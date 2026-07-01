@@ -1,19 +1,8 @@
-# Automation Snippets — Patterns, skills & reusable workflows
+:warning: Repo deprecated / Deprecado
 
-Colección de patrones, skills y flujos reutilizables para automatización de procesos.
+El contenido de este repositorio se ha migrado a **`ssergi88/cv-proyectos`**.
 
-## Contenido
+- Automation snippets → [cv-proyectos/automation](https://github.com/ssergi88/cv-proyectos/tree/main/automation)
+- Unified repo → [github.com/ssergi88/cv-proyectos](https://github.com/ssergi88/cv-proyectos)
 
-- **`browser-automation/`** — Protocolo de disciplina para automatización de navegador (SKILL.md) + snippets mínimos de Playwright (básico y via CDP).
-- **`patterns/`** — Patrones reutilizables: retry HTTP con backoff, LLM structured output, webhooks seguros con HMAC, generación de PDF desde HTML.
-- **`n8n/`** — Catálogo conceptual de plantillas de automatización n8n.
-
-## Stack
-
-Python, Playwright, requests, Flask, WeasyPrint, n8n.
-
-## Disclaimer
-
-Los snippets y patrones son genéricos. El catálogo n8n es una versión anonimizada de plantillas reales desarrolladas para clientes.
-
-No se incluyen workflows de n8n (JSON) ni imágenes por seguridad — este repo contiene solo descripciones conceptuales y patrones de código reutilizables.
+This repository is no longer maintained.
