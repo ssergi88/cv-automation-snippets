@@ -312,4 +312,4 @@ Una vez cargada, sigue las reglas como protocolo durante toda la sesión.
 - E2: extraída de "el #1 no le digas hermano" — el tono importa
 - E3: extraída de "manda solo el #1 como prueba"
 
-> *Atribución: este protocolo fue desarrollado originalmente en colaboración con Juanpe (Divisual) para el proyecto de automatización con n8n y Playwright de Deerbandid.*
+> *Atribución: este protocolo fue desarrollado originalmente en colaboración con un partner externo para un proyecto de automatización con n8n y Playwright.*
